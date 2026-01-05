@@ -7,7 +7,7 @@
 歡迎加入 LINE 好友直接測試功能：
 
 * **LINE ID**: `@634cslkd`
-* **使用方式**: 加入好友後，直接在聊天視窗輸入 **14** 或 **20** 碼的郵件查詢號碼（例如：`986634...`），系統即會自動回覆最新物流資訊。
+* **使用方式**: 加入好友後，直接在聊天視窗輸入 **14** 或 **20** 碼的郵件查詢號碼（例如：`00000000000000`），系統即會自動回覆最新物流資訊。
 
 ## ✨ 主要功能
 
@@ -21,7 +21,6 @@
 * **Backend**: Python Flask
 * **Interface**: LINE Messaging API (Flex Message)
 * **Crawler**: `requests` (模擬 POST 請求), `json` 解析
-* **Deployment**: 支援 Render / Railway / Heroku
 
 ## 🚀 安裝與執行
 
@@ -43,10 +42,8 @@
     ```
 
 4.  **設定 Webhook**
-    使用 `ngrok` 將本地 5000 port 對外開放，並將 URL 填入 LINE Developer Console。
-    ```bash
-    ngrok http 5000
-    ```
+    使用外部網子將程式對外開放，並將 URL 填入 LINE Developer Console。
+
 
 ## 📂 專案結構
 
@@ -54,6 +51,3 @@
 * `crawler.py`: 負責向中華郵政 API 發送請求並解析 JSON 回傳值
 * `flex_builder.py`: 負責將解析後的資料組裝成 LINE Flex Message JSON
 * `requirements.txt`: 專案依賴清單
-
----
-Created by [你的名字] | 2026
